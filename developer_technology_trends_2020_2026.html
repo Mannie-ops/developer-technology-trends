@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Technology Trends | Stack Overflow Surveys 2020–2026</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--cyan:#06b6d4;--ink:#1f2937;--muted:#64748b;--paper:#f5f7fb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#14213d,#1d4ed8);color:white;padding:64px 22px}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:#bae6fd}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.08;margin:12px 0 16px}
+header p{max-width:760px;color:#e0e7ff;font-size:1.1rem;margin:0}
+nav{background:white;border-bottom:1px solid #e5e7eb;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:22px;overflow:auto;padding-top:13px;padding-bottom:13px}
+nav a{color:#1d4ed8;text-decoration:none;font-weight:650;white-space:nowrap}
+main{padding:34px 0 64px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card,section{background:white;border:1px solid #e5eaf2;border-radius:16px;padding:24px;box-shadow:0 6px 20px #0f172a08}
+.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+section{margin-top:22px}h2{color:var(--navy);margin:0 0 12px;font-size:1.7rem}
+h3{color:var(--navy)}.muted{color:var(--muted)}
+.timeline{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:20px 0}
+.year{background:#eff6ff;border-radius:10px;padding:12px 6px;text-align:center;color:#1e40af;font-weight:750}
+.year small{display:block;font-weight:500;color:#64748b}
+.topic{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:17px 0;border-top:1px solid #e5e7eb}
+.topic:first-of-type{border-top:0}.topic strong{color:#1d4ed8}
+ul{padding-left:22px}li{margin:7px 0}
+.callout{border-left:4px solid var(--cyan);background:#ecfeff;padding:15px 18px;border-radius:8px;color:#164e63}
+.sources a{color:#1d4ed8;overflow-wrap:anywhere}
+footer{background:var(--navy);color:#cbd5e1;padding:28px 0;font-size:.9rem}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.topic{grid-template-columns:1fr;gap:4px}.timeline{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Developer ecosystem research · 2020–2026</div>
+<h1>How Developer Technologies Have Changed</h1>
+<p>A comparison of web technologies, databases, and artificial intelligence using the Stack Overflow Developer Survey series.</p>
+</div></header>
+<nav><div class="wrap">
+<a href="#overview">Overview</a><a href="#web">Web technologies</a><a href="#databases">Databases</a><a href="#ai">Artificial intelligence</a><a href="#conclusion">Conclusion</a><a href="#sources">Sources</a>
+</div></nav>
+<main class="wrap">
+<section id="overview">
+<h2>Overview</h2>
+<p>The Stack Overflow Developer Survey offers a recurring snapshot of the tools developers use and the technologies they are learning. Looking across the 2020–2026 editions reveals both continuity and change: the web platform remains foundational, database choices are broadening, and AI has become a major part of the developer conversation.</p>
+<div class="timeline">
+<div class="year">2020<small>Survey</small></div><div class="year">2021<small>Survey</small></div><div class="year">2022<small>Survey</small></div><div class="year">2023<small>AI focus grows</small></div><div class="year">2024<small>AI measures</small></div><div class="year">2025<small>AI adoption</small></div><div class="year">2026<small>Latest edition</small></div>
+</div>
+<div class="grid">
+<div class="card"><h3>Web development</h3><p>JavaScript and HTML/CSS remain core skills, while frameworks and typed tooling shape modern application development.</p></div>
+<div class="card"><h3>Databases</h3><p>Relational databases remain important, with PostgreSQL gaining visibility alongside MySQL and specialist data stores.</p></div>
+<div class="card"><h3>AI in development</h3><p>AI tools have moved from an emerging topic to a practical part of coding workflows, while trust and verification remain concerns.</p></div>
+</div>
+</section>
+<section id="web">
+<h2>1. Web technologies</h2>
+<p>Across the survey years, JavaScript and HTML/CSS consistently appear among the most-used technologies. This reflects the continued importance of browser-based applications and the web platform. The surrounding ecosystem has evolved: developers increasingly work with component frameworks, server-side JavaScript, and TypeScript.</p>
+<div class="topic"><strong>JavaScript and HTML/CSS</strong><div>These remain the foundation of front-end development. Their long-running presence indicates that core browser technologies continue to matter even as frameworks change.</div></div>
+<div class="topic"><strong>React and Node.js</strong><div>React is a prominent front-end framework/library, while Node.js lets developers use JavaScript on the server. Together they support full-stack JavaScript development.</div></div>
+<div class="topic"><strong>TypeScript</strong><div>TypeScript adds static type checking to JavaScript and has become an important choice for larger applications where maintainability and tooling matter.</div></div>
+<div class="callout"><b>Trend:</b> The web ecosystem is not replacing its foundations; it is building more layers of frameworks, tooling, and type safety on top of them.</div>
+</section>
+<section id="databases">
+<h2>2. Database technologies</h2>
+<p>The surveys show a diverse database landscape rather than a single technology serving every need. MySQL and PostgreSQL are widely used relational options. SQLite is useful when an application needs a lightweight embedded database, while MongoDB and Redis serve different data and performance needs.</p>
+<div class="topic"><strong>MySQL</strong><div>A long-established relational database used in many web applications and backend systems.</div></div>
+<div class="topic"><strong>PostgreSQL</strong><div>An open-source relational database known for standards support, extensibility, and advanced data features. Its prominence in developer surveys has grown over time.</div></div>
+<div class="topic"><strong>SQLite</strong><div>A lightweight, serverless relational database often used in local applications, mobile software, prototypes, and embedded environments.</div></div>
+<div class="topic"><strong>MongoDB and Redis</strong><div>MongoDB provides a document-oriented model; Redis is commonly used for caching and fast in-memory data operations. They complement rather than simply replace relational databases.</div></div>
+<div class="callout"><b>Trend:</b> Developers choose databases based on application requirements. PostgreSQL's growing popularity sits alongside continued use of MySQL, SQLite, MongoDB, and Redis.</div>
+</section>
+<section id="ai">
+<h2>3. Artificial intelligence</h2>
+<p>AI became a much more visible part of the developer survey discussion in the later years. The surveys increasingly asked about AI tools, their use in development, and developers' attitudes toward their output. This makes AI an important trend to compare, although question wording and answer choices can change from year to year.</p>
+<div class="topic"><strong>Use cases</strong><div>Developers use AI assistants to explain unfamiliar code, generate or complete code, debug errors, write tests, document projects, and learn new technologies.</div></div>
+<div class="topic"><strong>Productivity</strong><div>AI can speed up routine tasks and help developers explore solutions. Its value depends on the task, the quality of the prompt, and the developer's ability to evaluate the result.</div></div>
+<div class="topic"><strong>Accuracy and trust</strong><div>AI-generated code can be incorrect, insecure, outdated, or unsuitable for a project's architecture. Developers still need to test, review, and understand code before using it.</div></div>
+<div class="callout"><b>Trend:</b> AI is becoming a regular development aid, but it is best treated as an assistant—not a replacement for technical judgment, testing, or security review.</div>
+</section>
+<section id="conclusion">
+<h2>Conclusion</h2>
+<p>From 2020 through 2026, the broad direction of software development is a combination of stable foundations and expanding tools. JavaScript and HTML/CSS continue to anchor web development, while frameworks and TypeScript support increasingly structured applications. Database choices remain varied, with PostgreSQL becoming especially prominent while other systems continue to serve important roles. AI has emerged as a major part of the developer workflow, offering speed and assistance but also requiring careful verification.</p>
+<p>The main lesson is that developers benefit from strong fundamentals and the ability to evaluate new tools. Frameworks, databases, and AI assistants can change, but understanding programming concepts, data design, testing, and security remains essential.</p>
+</section>
+<section id="sources" class="sources">
+<h2>Sources and methodology</h2>
+<p>This page is a qualitative comparison of the annual Stack Overflow Developer Survey series. Survey participation, question wording, response options, and reporting categories can change between editions. For that reason, this page describes broad patterns rather than presenting a single numerical time series that could imply directly comparable measurements where the survey questions differ.</p>
+<ul>
+<li><a href="https://survey.stackoverflow.co/2020" target="_blank" rel="noopener">Stack Overflow Developer Survey 2020</a></li>
+<li><a href="https://survey.stackoverflow.co/2021" target="_blank" rel="noopener">Stack Overflow Developer Survey 2021</a></li>
+<li><a href="https://survey.stackoverflow.co/2022" target="_blank" rel="noopener">Stack Overflow Developer Survey 2022</a></li>
+<li><a href="https://survey.stackoverflow.co/2023" target="_blank" rel="noopener">Stack Overflow Developer Survey 2023</a></li>
+<li><a href="https://survey.stackoverflow.co/2024" target="_blank" rel="noopener">Stack Overflow Developer Survey 2024</a></li>
+<li><a href="https://survey.stackoverflow.co/2025" target="_blank" rel="noopener">Stack Overflow Developer Survey 2025</a></li>
+<li><a href="https://survey.stackoverflow.co/2026" target="_blank" rel="noopener">Stack Overflow Developer Survey 2026</a></li>
+</ul>
+<p class="muted">Prepared as a student research and visualization webpage. Consult the original survey reports for exact percentages and question-level comparisons.</p>
+</section>
+</main>
+<footer><div class="wrap">Developer Technology Trends · Stack Overflow Developer Surveys 2020–2026</div></footer>
+</body>
+</html>
